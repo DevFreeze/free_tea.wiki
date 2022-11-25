@@ -19,5 +19,5 @@ In this Wiki are general information regarding coding conventions and how to han
 
 ### Code
 
-[Clean code principles](https://github.com/DevFreeze/amadeus_fire/wiki/Clean-code-principles)
+[Clean code principles](wiki/Clean-code-principles)
 [App development]
