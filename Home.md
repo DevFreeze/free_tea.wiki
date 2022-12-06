@@ -9,6 +9,7 @@ In this Wiki are general information regarding coding conventions and how to han
 
 ### Issues - Workflow
 
+Wie wird ein neues Issue angelegt
 [Lifecycle of Issues](https://github.com/DevFreeze/amadeus_fire/wiki/Lifecycle-of-Issues)
 
 
