@@ -10,6 +10,7 @@ In this Wiki are general information regarding coding conventions and how to han
 ### Issues - Workflow
 
 [Wie wird ein neues Issue angelegt](wiki/Kommt-noch)
+
 [Lifecycle of Issues](https://github.com/DevFreeze/amadeus_fire/wiki/Lifecycle-of-Issues)
 
 
@@ -21,4 +22,5 @@ In this Wiki are general information regarding coding conventions and how to han
 ### Code
 
 [Clean code principles](wiki/Clean-code-principles)
+
 [App development](wiki/Kommt-noch)
