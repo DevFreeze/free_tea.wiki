@@ -16,7 +16,7 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 ### Git
 
-[Creating a new feature branch](https://github.com/DevFreeze/amadeus_fire/wiki/Creating-a-new-feature-branch)
+[Creating a new branch](wiki/Creating-a-new-branch)
 
 
 ### Code
