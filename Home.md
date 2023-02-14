@@ -1,9 +1,9 @@
 Welcome to the FreeTea Wiki.
 
-In this Wiki are general information regarding coding conventions and how to handle issues/tasks but also specific information on how to develop features with helpful tipps and examples in the code base.
+In this Wiki are general guidelines regarding coding conventions and how to handle issues/tasks but also specific guidelines on how to develop features with helpful tipps and examples in the code base.
 
 
-[General information](wiki/General-information)
+[General guidelines](wiki/General-guidelines)
 
 ## How to
 
@@ -22,5 +22,7 @@ In this Wiki are general information regarding coding conventions and how to han
 ### Code
 
 [Clean code principles](wiki/Clean-code-principles)
+
+### Decvelopment
 
 [App development](wiki/Kommt-noch)
