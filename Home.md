@@ -25,4 +25,10 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 ### Development
 
-[App development](wiki/Kommt-noch)
+[Services](wiki/Services)
+
+[Provider](wiki/Provider)
+
+[ViewModels](wiki/ViewModels)
+
+[Screens/Widgets](wiki/Screens-and-widgets)
