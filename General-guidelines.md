@@ -1,4 +1,4 @@
-Here are some general rules and information ;)
+Here are some general guidelines ;)
 
 * Never work directly on the master or develop branches. Always create feature/bug/hotfix branches
 * Only Lead developers should merge branches into the develop and master branches
