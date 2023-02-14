@@ -11,7 +11,7 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 [Wie wird ein neues Issue angelegt](wiki/Kommt-noch)
 
-[Lifecycle of Issues](https://github.com/DevFreeze/amadeus_fire/wiki/Lifecycle-of-Issues)
+[Lifecycle of Issues](wiki/Lifecycle-of-Issues)
 
 
 ### Git
@@ -23,6 +23,6 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 [Clean code principles](wiki/Clean-code-principles)
 
-### Decvelopment
+### Development
 
 [App development](wiki/Kommt-noch)
