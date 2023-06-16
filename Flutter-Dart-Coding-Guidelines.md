@@ -1,1 +1,1 @@
-[Widgets](https://github.com/DevFreeze/free_tea/wiki/Widgets)
+[Widgets](../wiki/Widgets)
