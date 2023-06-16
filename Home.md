@@ -23,6 +23,8 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 [Clean code principles](wiki/Clean-code-principles)
 
+[Flutter/Dart coding guidelines](wiki/Flutter-Dart-Coding-Guidelines)
+
 ### Development
 
 [Services](wiki/Services)
