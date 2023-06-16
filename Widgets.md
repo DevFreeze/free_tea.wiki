@@ -51,7 +51,7 @@ class MyApp extends StatelessWidget {
 
 ### GOOD
 
-Note, that in this example, the "const" parameter can be added to "MaterialApp", which improves performance.
+Note, that in this example, the `const` parameter can be added to `MaterialApp`, which improves performance.
 
 ```
 import 'package:flutter/material.dart';
