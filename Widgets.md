@@ -1,4 +1,4 @@
-# Extracting Widgets
+## Extracting Widgets
 
 * Prefer creating separate classes over functions for widgets.
 * Widgets should never be returned as a function. Functions are called every time, while constant classes are cached, resulting in improved performance.
