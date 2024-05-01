@@ -7,7 +7,7 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 2. Don't repeat yourself ([DRY](Don't-repeat-yourself)).
 3. Follow standard conventions.
 4. [Boy scout rule](Boy-Scout-Rule). Leave the campground cleaner than you found it.
-5. Always find root cause. Always look for the root cause of a problem.
+5. Always find the root cause. Always look for the root cause of a problem.
 
 ## Understandability tips
 1. Be consistent. If you do something a certain way, do all similar things in the same way.
