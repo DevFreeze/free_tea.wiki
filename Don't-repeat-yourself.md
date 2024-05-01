@@ -2,6 +2,8 @@ Duplication is considered a bad practice in programming because it makes the cod
 * If the same or similar piece of code is used in more than one place, that piece of code should be relocated to a separate function, widget, or screen.
 * This rule applies to any piece of code, which exceeds 5 lines.
 
+_To avoid duplication in the first place:_ **NEVER** just a whole file or function and make minor changes. Think about a useful separation and place for the function to be re-usable.
+
 **BAD**:
 
 ```
