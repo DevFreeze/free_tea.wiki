@@ -1,7 +1,7 @@
 ## General
 
 - **Use `final` over `var`**: Dart provides several [advantages](Advantage-of-final-over-var) that are primarily related to enforcing immutability and improving code clarity
-- **Trailing comma for formatting**: This helps the automatic formatter to insert an appropriate amount of line breaks for Flutter-style [code]()
+- **Trailing comma for formatting**: This helps the automatic formatter to insert an appropriate amount of line breaks for Flutter-style [code](Using-trailing-commas)
 - **Separate logic from UI**: Screens, Widgets, Services, States, Utilities, etc. all have their own [purpose]()
 - **No "Super"-widgets**: Don't create widgets that serve many multiple purposes at [once]()
 - **No "Super"-files**: Don't create files with a lot of classes, to have it all "in one place". One file per class
