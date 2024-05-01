@@ -4,7 +4,7 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 
 ## General rules
 1. Keep it simple, stupid (KISS). Simpler is always better. Reduce complexity as much as possible.
-2. Don't repeat yourself (DRY).
+2. Don't repeat yourself ([DRY](Don't-repeat-yourself)).
 3. Follow standard conventions.
 4. Boy scout rule. Leave the campground cleaner than you found it.
 5. Always find root cause. Always look for the root cause of a problem.
