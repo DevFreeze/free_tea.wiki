@@ -15,7 +15,7 @@
 - **Reusable Widgets**: Create reusable widgets to avoid code duplication and maintain a consistent look throughout your app.
 - **Optimize Performance**: Be cautious about the rebuilds of your widgets. Use const constructors where possible, and leverage tools like the Flutter performance view to identify and fix performance issues.
 - [How to create reusable and performant widgets](Widgets)
-- [How to use initState and dispose]()
+- [How to use initState and dispose](Using-initState-and-dispose)
 
 
 ## Performance
