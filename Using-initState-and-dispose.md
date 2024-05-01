@@ -4,9 +4,9 @@ Start the initState with super.initState and end the dispose with super.dispose,
 
 From the official Flutter documentation:
 
-"Implementations of this method should start with a call to the inherited method, as in [super.initState()](https://api.flutter.dev/flutter/widgets/State/initState.html)."
+> "Implementations of this method should start with a call to the inherited method, as in [super.initState()](https://api.flutter.dev/flutter/widgets/State/initState.html)."
 
-"Implementations of this method should end with a call to the inherited method, as in [super.dispose()](https://api.flutter.dev/flutter/widgets/State/dispose.html)."
+> "Implementations of this method should end with a call to the inherited method, as in [super.dispose()](https://api.flutter.dev/flutter/widgets/State/dispose.html)."
 
 For detailed explanation, see: https://stackoverflow.com/a/58400324
 
