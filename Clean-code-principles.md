@@ -3,11 +3,12 @@ Here are some clean code principles, which should be retained to ensure that the
 Code is clean if it can be understood easily – by everyone on the team. Clean code can be read and enhanced by a developer other than its original author. With understandability comes readability, changeability, extensibility and maintainability.
 
 ## General rules
-1. Follow standard conventions.
-2. Keep it simple stupid. Simpler is always better. Reduce complexity as much as possible.
-3. Boy scout rule. Leave the campground cleaner than you found it.
-4. Always find root cause. Always look for the root cause of a problem.
-5. Don't repeat yourself (DRY)
+1. KISS -> Keep it simple, stupid
+2. DRY -> Don't repeat yourself
+3. Follow standard conventions.
+4. Keep it simple stupid. Simpler is always better. Reduce complexity as much as possible.
+5. Boy scout rule. Leave the campground cleaner than you found it.
+6. Always find root cause. Always look for the root cause of a problem.
 
 ## Understandability tips
 1. Be consistent. If you do something a certain way, do all similar things in the same way.
