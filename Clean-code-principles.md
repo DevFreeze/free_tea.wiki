@@ -14,7 +14,7 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 2. Use explanatory variables.
 
 ## Names rules
-1. Choose descriptive and unambiguous names.
+1. Choose descriptive and unambiguous [names](Naming-variables).
 2. Make meaningful distinction.
 3. Use pronounceable names.
 4. Use searchable names.
