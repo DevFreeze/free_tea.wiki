@@ -22,3 +22,6 @@ Separating logic from UI in Flutter, or any other front-end framework, is a key 
 **5. Better Design Practices**
 
 * Focus on User Experience: With logic taken care of separately, UI developers can focus solely on the user experience, ensuring that the application is as intuitive and responsive as possible.
+
+
+For further description how to separate and what are the tasks of each [class](../wiki#development).
