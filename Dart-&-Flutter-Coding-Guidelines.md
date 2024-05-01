@@ -1,6 +1,6 @@
 ## General
 
-- **Use `final` over `var`**: Dart provides several [advantages]() that are primarily related to enforcing immutability and improving code clarity
+- **Use `final` over `var`**: Dart provides several [advantages](Advantage-of-final-over-var) that are primarily related to enforcing immutability and improving code clarity
 - **Trailing comma for formatting**: This helps the automatic formatter to insert an appropriate amount of line breaks for Flutter-style [code]()
 - **Separate logic from UI**: Screens, Widgets, Services, States, Utilities, etc. all have their own [purpose]()
 - **No "Super"-widgets**: Don't create widgets that serve many multiple purposes at [once]()
