@@ -3,7 +3,7 @@ Welcome to the FreeTea Wiki.
 In this Wiki are general guidelines regarding coding conventions and how to handle issues/tasks but also specific guidelines on how to develop features with helpful tipps and examples in the code base.
 
 
-[General guidelines](wiki/General-guidelines)
+[General guidelines](General-guidelines)
 
 ## How to
 
@@ -11,26 +11,26 @@ In this Wiki are general guidelines regarding coding conventions and how to hand
 
 [Wie wird ein neues Issue angelegt](wiki/Kommt-noch)
 
-[Lifecycle of Issues](wiki/Lifecycle-of-Issues)
+[Lifecycle of Issues](Lifecycle-of-Issues)
 
 
 ### Git
 
-[Creating a new branch](wiki/Creating-a-new-branch)
+[Creating a new branch](Creating-a-new-branch)
 
 
 ### Code
 
-[Clean code principles](wiki/Clean-code-principles)
+[Clean code principles](Clean-code-principles)
 
-[Flutter/Dart coding guidelines](wiki/Flutter-Dart-Coding-Guidelines)
+[Flutter/Dart coding guidelines](Flutter-Dart-Coding-Guidelines)
 
 ### Development
 
-[Services](wiki/Services)
+[Services](Services)
 
-[Provider](wiki/Provider)
+[Provider](Provider)
 
-[ViewModels](wiki/ViewModels)
+[ViewModels](ViewModels)
 
-[Screens/Widgets](wiki/Screens-and-widgets)
+[Screens/Widgets](Screens-and-widgets)
