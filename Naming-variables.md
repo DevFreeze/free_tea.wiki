@@ -2,12 +2,12 @@
 
 ### 1. Clarity and Readability
 
-* Descriptive Naming: Using names that describe what the variable holds makes the code more intuitive and easier to understand. For example, customerAge is immediately understood as containing age information about a customer, whereas data or info provides no such context.
+* Descriptive Naming: Using names that describe what the variable holds makes the code more intuitive and easier to understand. For example, `customerAge` is immediately understood as containing age information about a customer, whereas `data` or `info` provides no such context.
 * Maintainability: When code is clear, it's easier for others (or you in the future) to read and maintain. Descriptive names help prevent misunderstandings that could lead to errors during code modifications or updates.
 
 ### 2. Reduce Need for Comments
 
-* Self-explanatory Code: Good variable names can often eliminate the need for additional comments. If a variable is named totalDistanceTraveled, it is instantly clear what that variable represents, reducing the need to clutter the code with explanatory comments.
+* Self-explanatory Code: Good variable names can often eliminate the need for additional comments. If a variable is named `totalDistanceTraveled`, it is instantly clear what that variable represents, reducing the need to clutter the code with explanatory comments.
 * Efficiency in Understanding: It's quicker to grasp the purpose of a piece of code if the variables clearly indicate their roles. This speeds up both learning and reviewing processes.
 
 ### 3. Easier Debugging
