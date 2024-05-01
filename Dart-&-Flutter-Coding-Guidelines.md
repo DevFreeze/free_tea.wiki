@@ -3,7 +3,7 @@
 - **Use `final` over `var`**: Dart provides several [advantages](Advantage-of-final-over-var) that are primarily related to enforcing immutability and improving code clarity
 - **Trailing comma for formatting**: This helps the automatic formatter to insert an appropriate amount of line breaks for Flutter-style [code](Using-trailing-commas)
 - **Separate logic from UI**: Screens, Widgets, Services, Providers, Utils, etc. all have their own [purpose](Logic-and-UI-separation)
-- **No "Super"-widgets**: Don't create widgets that serve many multiple purposes at once
+- **No "Super"-widgets**: Don't create widgets that serve many multiple purposes at [once](Super-Widget)
 - **No "Super"-files**: Don't create files with a lot of classes, to have it all "in one place". One file per class
 - **Break down big files**: Files that exceed the limit of 300 lines should be considered for a break down into smaller files (classes, widgets, etc.)
 
