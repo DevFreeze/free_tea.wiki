@@ -18,7 +18,7 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 2. Make meaningful distinction.
 3. Use pronounceable names.
 4. Use searchable names.
-5. Replace magic numbers with named constants.
+5. Replace [magic numbers](Magic-numbers) with named constants.
 6. Avoid encodings. Don't append prefixes or type information.
 
 ## Functions rules
