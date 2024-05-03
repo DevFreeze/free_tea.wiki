@@ -26,7 +26,7 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 2. Do one thing.
 3. Use descriptive names.
 4. Prefer fewer arguments.
-5. Don't use flag arguments. Split method into several independent methods that can be called from the client without the flag.
+5. Don't use flag arguments. Split method into several independent methods that can be called from the client without the [flag](Flag-argument).
 
 ## Comments rules
 1. Always try to explain yourself in code.
