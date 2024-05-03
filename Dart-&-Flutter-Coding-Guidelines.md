@@ -23,3 +23,8 @@
 - **Use const whenever possible**: const can be used for variables that should be compile-time [constants](Using-const)
 - **Use tear-offs instead of lambdas**: Both serve the purpose of passing a function as an argument to another function, but there are some slight [differences](Tear‐off-vs.-Lambda)
 - **Use classes over helper functions**: Widgets should only be returned via a constructor and not by a helper [function](Widgets-vs.-Helper-functions)
+
+## pubspec.yaml
+
+- [Package imports](Package-imports)
+- [Asset imports](Asset-imports)
